@@ -1,13 +1,17 @@
-# VIGIL
+<a href="https://www.hexitlabs.com/"><img src="https://raw.githubusercontent.com/hexitlabs/vigil/main/.github/project.svg" alt="HexIT Labs · Vigil · AI agent tool calls" width="100%"></a>
+
+# Vigil
 
 [![CI](https://github.com/hexitlabs/vigil/actions/workflows/ci.yml/badge.svg)](https://github.com/hexitlabs/vigil/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/vigil-agent-safety)](https://www.npmjs.com/package/vigil-agent-safety)
 [![npm bundle size](https://img.shields.io/bundlephobia/minzip/vigil-agent-safety)](https://bundlephobia.com/package/vigil-agent-safety)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 
-**Zero-dependency, <2ms safety guardrails for AI agents.**
+**Check an agent’s proposed action before it runs.**
 
-Vigil validates what AI agents **do**, not what they say. Drop it in front of any tool-calling agent to catch destructive commands, data exfiltration, SSRF, injection attacks, and more — before they execute.
+Vigil is a zero-dependency TypeScript library. Pass it a tool name and parameters, then use its decision to allow, block or escalate the call in your application.
+
+[Install](#install) · [Quick start](#quick-start) · [Rules](#what-it-catches) · [API](#api) · [Integration examples](#integration-examples)
 
 ## Install
 
@@ -173,4 +177,4 @@ Every bit helps us keep building open source security tools.
 
 ## License
 
-Apache 2.0 — Built by [HexIT Labs](https://github.com/hexitlabs)
+Apache 2.0 · Built by [HexIT Labs](https://github.com/hexitlabs) · [Applied AI consulting](https://www.hexitlabs.com/services/ai-agents)
